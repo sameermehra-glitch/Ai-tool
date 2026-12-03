@@ -1,0 +1,34 @@
+ai‑video‑generator/
+│
+├─ .github/
+│   └─ workflows/
+│        └─ ci.yml                # GitHub Actions CI
+│
+├─ .streamlit/
+│   ├─ config.toml                # theme & default settings
+│   └─ secrets.toml.example       # template for API keys
+│
+├─ src/
+│   ├─ __init__.py
+│   ├─ config.py                  # env‑vars, constants
+│   ├─ core/
+│   │   ├─ __init__.py
+│   │   ├─ video_service.py       # Replicate + ffmpeg + TTS + up‑scale
+│   │   ├─ cache.py               # disk‑cache wrapper
+│   │   └─ analytics.py           # simple pandas/altair helpers
+│   ├─ db/
+│   │   ├─ __init__.py
+│   │   └─ models.py              # SQLAlchemy (history table)
+│   └─ ui/
+│       ├─ __init__.py
+│       ├─ sidebar.py
+│       ├─ main_page.py
+│       └─ history_page.py
+│
+├─ app/
+│   └─ main.py                    # Streamlit entry point
+│
+├─ Dockerfile
+├─ docker‑compose.yml
+├─ requirements.txt
+└─ README.md
